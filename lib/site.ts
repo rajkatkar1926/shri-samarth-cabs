@@ -26,6 +26,7 @@ export const SITE_PAGES: SitePage[] = [
   { href: "/solapur-to-sangli-miraj-taxi", label: "Solapur to Sangli and Miraj", group: "Routes" },
   { href: "/solapur-to-satara-taxi", label: "Solapur to Satara", group: "Routes" },
   { href: "/solapur-to-bengaluru-taxi", label: "Solapur to Bengaluru", group: "Routes" },
+  { href: "/solapur-to-kalaburagi-taxi", label: "Solapur to Kalaburagi", group: "Routes" },
   { href: "/solapur-to-tuljapur-taxi", label: "Solapur to Tuljapur", group: "Routes" },
   { href: "/solapur-to-akkalkot-taxi", label: "Solapur to Akkalkot", group: "Routes" },
   { href: "/solapur-to-pandharpur-taxi", label: "Solapur to Pandharpur", group: "Routes" },
