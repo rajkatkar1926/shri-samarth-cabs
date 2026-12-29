@@ -66,3 +66,5 @@
 - Build passes; built page has one H1, canonical, FAQ markup, phone 95116 00787; old 97637 absent everywhere in source.
 - Branch seo/2026-12-29-kalaburagi-page, PR opened, NOT merged (awaiting Raj yes). Search Console submission only after it is live.
 - Still open from before: PR 10 (7 Nov depth plan) unmerged; Search Console sign-in in the browser pane; Maps name/category recheck.
+- 2026-12-29 (Raj: "push live"): PR 11 merged 05:51 UTC, deployed by hand in Dokploy. Live check: /solapur-to-kalaburagi-taxi 200 with correct H1, sitemap 34 URLs, six-car text live on /cars and /solapur-to-pune-taxi.
+- Search Console (signed in this time): Kalaburagi page was "URL is not on Google"; Request indexing sent, "Indexing requested" confirmed. Sitemap resubmitted: Success, read today, 34 pages. Overview shows 80 web clicks (3 months), 23 indexed / 15 not indexed.
