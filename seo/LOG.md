@@ -57,3 +57,12 @@
 - 2026-10-30 (Raj: "build all remaining pages"): branch seo/2026-10-30-new-pages-2, built 3 pages from competitor-map queue using only our own measured facts: /solapur-to-satara-taxi (219 km, 4h25 by Google Maps, tolls flagged, read in browser today), /solapur-pilgrimage-tours (hub linking all temple routes, trips, guides), /guides/places-near-solapur-within-100-km (distances already on our pages). Added to footer/menu + sitemap (33 pages). Build passes, FAQ markup present, old number absent. NOT pushed/merged, awaiting Raj yes.
 - NOT built (facts unverified, no invention): taxi fare explainer (needs Raj's fare rules), Pune-Solapur highway guide (tolls), Solapur to Shirdi by car/bus/train, Ola/Uber in Solapur, temple timings, Kartiki Ekadashi / Datta Jayanti 2026 posts (dates from official sources only).
 - 2026-10-30: PR 9 merged, deployed by hand, live check OK (satara 200, pilgrimage hub 200, places guide 200, sitemap 33 URLs). Search Console: Request indexing sent and confirmed for /solapur-to-satara-taxi, /solapur-pilgrimage-tours, /guides/places-near-solapur-within-100-km (all were "URL is unknown to Google"). Sitemap not resubmitted by hand (already on file; Google re-reads). Recheck indexing in 7 days.
+
+## 2026-12-29 (Tue, new page, automated)
+- Backlog list in PLAN.md is all built; remaining competitor-queue items still need facts from Raj (fares, tolls, timings). Picked a new route with only measured facts: Solapur to Kalaburagi (Gulbarga).
+- Distance read on Google Maps in the browser today, same start point as other pages: fastest 128 km, 2 h 46 min via NH 150 + SH 10, tolls flagged; other options 143 km (NH 65 + NH 150) and 152 km (NH 150). Places named only from Google Maps' own stops list (Sharana Basaveshwara Temple, Gulbarga Fort). No fares, no timings.
+- New page /solapur-to-kalaburagi-taxi: answer-first lead, 7 sections, 8 FAQs with FAQ markup, links to Gangapur + Vijayapura. Added to menu/footer and sitemap (34 pages).
+- Fixed shared car text on all route pages: listed five cars, missed the Cruiser; now six (matches PLAN fleet).
+- Build passes; built page has one H1, canonical, FAQ markup, phone 95116 00787; old 97637 absent everywhere in source.
+- Branch seo/2026-12-29-kalaburagi-page, PR opened, NOT merged (awaiting Raj yes). Search Console submission only after it is live.
+- Still open from before: PR 10 (7 Nov depth plan) unmerged; Search Console sign-in in the browser pane; Maps name/category recheck.

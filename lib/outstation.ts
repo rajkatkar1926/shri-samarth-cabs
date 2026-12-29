@@ -33,12 +33,13 @@ const outRoutes = [
   { href: "/solapur-to-sangli-miraj-taxi", label: "Solapur to Sangli and Miraj taxi" },
   { href: "/solapur-to-satara-taxi", label: "Solapur to Satara taxi" },
   { href: "/solapur-to-bengaluru-taxi", label: "Solapur to Bengaluru taxi" },
+  { href: "/solapur-to-kalaburagi-taxi", label: "Solapur to Kalaburagi taxi" },
   { href: "/solapur-outstation-taxi", label: "All Solapur outstation routes" },
 ];
 const others = (slug: string) => outRoutes.filter((r) => r.href !== `/${slug}`);
 
 const carsParas = [
-  "We run Swift Dzire, Ertiga, Innova Crysta, Tempo Traveller and Urbania, all with a driver. A Dzire suits two to four people with light bags. An Ertiga or Innova Crysta suits a family with luggage. For a wedding party, an office group or a large family, ask about the Tempo Traveller or Urbania.",
+  "We run Swift Dzire, Ertiga, Innova Crysta, Cruiser, Tempo Traveller and Urbania, all with a driver. A Dzire suits two to four people with light bags. An Ertiga or Innova Crysta suits a family with luggage. For a wedding party, an office group or a large family, ask about the Cruiser, Tempo Traveller or Urbania.",
   "Tell us how many people are travelling and how many bags. We suggest a car that fits, not the biggest one.",
 ];
 
@@ -590,6 +591,49 @@ export const outstationPages: OutstationInfo[] = [
     related: [
     { href: "/solapur-to-hyderabad-taxi", label: "Solapur to Hyderabad taxi" },
       ...others("solapur-to-bengaluru-taxi"),
+    ],
+  },
+  {
+    slug: "solapur-to-kalaburagi-taxi",
+    crumb: "Solapur to Kalaburagi taxi",
+    title: "Solapur to Kalaburagi (Gulbarga) Taxi | Shri Samarth Cabs",
+    description: "Taxi from Solapur to Kalaburagi (Gulbarga) with a driver: about 128 km, under three hours by Google Maps. Call Shri Samarth Cabs and we confirm the quote.",
+    eyebrow: "Taxi from Solapur to Kalaburagi",
+    h1: "Solapur to Kalaburagi (Gulbarga) taxi with a driver",
+    lead: "Kalaburagi is about 128 km from Solapur, a little under three hours by the fastest Google Maps route. We pick you up at your door in Solapur, drive you there with a driver, and wait or bring you back if you want. Call with your date and we confirm the car and the quote before you travel.",
+    facts: [
+      { big: "About 128 km", small: "Google Maps estimate" },
+      { big: "Under 3 hours", small: "fastest route, usual traffic" },
+      { big: "Quote on call", small: "confirmed before you go" },
+    ],
+    image: "/fleet/Swift_Dzire.webp",
+    imageAlt: "Swift Dzire cab for Solapur to Kalaburagi trips",
+    sections: [
+      { h2: "The road from Solapur to Kalaburagi", paras: ["Kalaburagi, also known as Gulbarga, is across the state border in Karnataka. From central Solapur, the fastest Google Maps route is about 128 km via NH 150 and SH 10, and it shows about 2 hours 46 minutes in usual traffic. Google Maps flags tolls on this route.", "Google Maps also shows two longer options: about 143 km via NH 65 and NH 150, and about 152 km via NH 150 alone. Your driver takes the road that suits the day, and the time changes with your pickup point, traffic and stops."] },
+      { h2: "Who books this trip", list: ["Families visiting relatives in Kalaburagi", "Devotees going for darshan at the Sharana Basaveshwara Temple", "Business, court, hospital and college visits that need a fixed return time", "Groups making a one-day trip there and back"] },
+      { h2: "Places people visit in Kalaburagi", paras: ["Google Maps lists the Shri Sharana Basaveshwara Temple and Gulbarga Fort among the main stops in the city. If you want to see one or both, tell us when you call so we plan the waiting time.", "Ganagapur (Gangapur), with its Dattatreya temple, is also in Kalaburagi district. If you want darshan there on the same trip, say so and we plan the order of stops and confirm the quote."] },
+      { h2: "A day trip there and back", paras: ["With under three hours each way, a same-day return is possible. Leave Solapur in the morning and you have time for your work or darshan before the drive home. Tell us the time you need to be in Kalaburagi and the time you want to start back, and we plan the pickup around it."] },
+      { h2: "Which car for Kalaburagi", paras: carsParas },
+      { h2: "Crossing into Karnataka", paras: ["Because the trip crosses from Maharashtra into Karnataka, tell us your plan early. We confirm how the border permit and any road charges affect the quote before you leave, so there is no surprise on the day."] },
+      { h2: "What to tell us when you call", list: commonEnquire },
+    ],
+    mapsUrl: googleMapsRoute("Kalaburagi, Karnataka"),
+    mapsLabel: "Open the Google Maps driving route to Kalaburagi",
+    waExtra: "Destination: Kalaburagi",
+    faqs: [
+      { q: "How far is Kalaburagi from Solapur?", a: "About 128 km by the fastest Google Maps route from central Solapur, via NH 150 and SH 10. The distance changes with your pickup point and the route." },
+      { q: "How long does Solapur to Kalaburagi take by car?", a: "Google Maps shows about 2 hours 46 minutes on the fastest route in usual traffic, without long stops." },
+      { q: "Is Kalaburagi the same as Gulbarga?", a: "Yes. Kalaburagi is the current name of the city also known as Gulbarga, in Karnataka." },
+      { q: "Can I go and return the same day?", a: "Yes. Tell us when you want to leave and when you want to start back, and we plan the trip around it." },
+      { q: "Can I add Ganagapur (Gangapur) to the trip?", a: "Yes. Ganagapur is in Kalaburagi district. Tell us when you call and we plan the order of stops and confirm the quote." },
+      { q: "Are there tolls on the way?", a: "Google Maps flags tolls on the fastest route. We include road charges and the border permit in the quote we confirm before you leave." },
+      { q: "Is the driver included?", a: "Yes. Every car goes with a driver." },
+      { q: "How do I get the fare?", a: "Call or WhatsApp. We confirm the quote for your date and car. We do not publish fixed fares." },
+    ],
+    related: [
+      { href: "/solapur-to-gangapur-taxi", label: "Solapur to Gangapur taxi" },
+      { href: "/solapur-to-vijayapura-taxi", label: "Solapur to Vijayapura taxi" },
+      ...others("solapur-to-kalaburagi-taxi").filter((r) => r.href !== "/solapur-to-vijayapura-taxi"),
     ],
   },
 ];
